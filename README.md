@@ -17,4 +17,7 @@ currently studying: Computer Science | Cybersecurity | Microservices | Apache Ka
 
 ---
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=davidantass&layout=compact&theme=catppuccin_mocha&hide_border=true&langs_count=6&hide=HTML,CSS,SCSS,JavaScript,Dockerfile,Batchfile,shell,TypeScript&count_private=true)
+
+
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=davidantass&layout=compact&theme=catppuccin_mocha&hide_border=true&langs_count=20&hide=HTML,CSS,C%2B%2B,Shell,Batchfile,JavaScript,Dockerfile,SCSS&count_private=true)
+
