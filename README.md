@@ -5,11 +5,11 @@
   <a href="mailto:davidantasdev@gmail.com"><img src="https://img.shields.io/badge/Email-30363D?style=flat&logo=gmail&logoColor=white"alt="Email"></a>
 <p>
   
-**Computer Science student** and **backend developer** focused on **Java**, **Spring Boot**, and **Software Engineering**. I'm interested in understanding how systems work, from **application development** to **infrastructure**, **networking**, and **security**.
+**Computer Science student** and **backend developer** focused on **Java**, **Spring Boot**, and **Software Engineering**. Interested in building software and understanding how systems work, including databases, infrastructure, networking, and security.
 
-I have hands-on experience building **REST APIs**, implementing **authentication** and **authorization** with **Spring Security** and **JWT**, and managing **data persistence** with **JPA/Hibernate**, **SQL**, and **NoSQL databases**. I also write **automated tests** with **JUnit** and **Mockito**, and use **Docker**, **Git**, **Swagger/OpenAPI**, and **Postman**, following **SOLID principles**, **Clean Code**, and software development best practices. 
+I have experience developing **REST APIs**, implementing authentication and authorization with **Spring Security** and **JWT**, and working with **JPA/Hibernate**, **SQL**, and **NoSQL databases**. I also work with automated testing using **JUnit** and **Mockito**, alongside tools such as **Docker**, **Git**, **Swagger/OpenAPI**, and **Postman**.
 
 <p align="left">
-  <img height="38" src="https://skillicons.dev/icons?i=java,spring,python,rust,postgres,mysql,mongodb,redis,docker,linux,git,maven,postman" />
+  <img height="38" src="https://skillicons.dev/icons?i=java,spring,rust,postgres,mysql,mongodb,redis,docker,linux,git,maven,postman" />
 </p>
 
